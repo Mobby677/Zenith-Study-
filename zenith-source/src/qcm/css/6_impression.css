@@ -1,0 +1,19 @@
+/* ===== IMPRESSION ET PDF ===== encre noire sur papier blanc, sans verre ni barres (format de page : styles.css) */
+#print{display:none}
+@media print{
+ :host,:host([data-theme]){--bg:#fff;--panel:#fff;--fill:#f4f5f7;--fill2:#e5e7eb;--trk:#e5e7eb;--s2:#f4f5f7;--s3:#e5e7eb;--line:#d5d9e0;--ln2:#b6bdc9;--ink:#000;--ink2:#222;--mute:#444;--main:#4338ca;--pick:#eef0fb;--on:#eef0fb;--glass:#fff;--glass2:#fff;--tint:none;--cy:#3730a3;--vi:#5b21b6;--acS:#eef0fb;--gn:#047857;--em:#065f46;--gnS:#eaf6f1;--gnB:#047857;--onG:#fff;--amF:#b45309;--am:#7c3a04;--amS:#fbf3e2;--onA:#fff;--rd:#be123c;--ro:#9f1239;--rdS:#fceef1;--cd:#2563eb;--co:#c2560a;--cg:#0e8a5f;--cr:#7c3aed;--cm:#64748b;color:#000;font-size:10.5pt;line-height:1.42;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .page{max-width:none;padding:0!important}.wrap{container-type:normal}
+ .card,.synb,.nbc,.fold,.exbar{overflow:visible;padding:0;border:0;border-radius:0;background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none}.card::before{content:none}.card{margin-bottom:12pt}
+ .tb,.skip,.ph-a,.ph>.seg,.tabs,.bar,.acts,.pn,.rail,.pal,#synI,#toasts,#sent,#tip,.alert,dialog,.chr-a,[data-a=proft],.synb summary>.ic,.fold summary>.ic,.know summary>.ic,.mk,.emoji,.car,[data-a=carnetnote]{display:none!important}
+ .syn,.nbc,.far{content-visibility:visible}.syn{margin:0;padding:0}
+ .cols,.plan,.exset,.calw,.nbtop,.bento{display:block}.enonce{font-size:1em;line-height:1.45}
+ .ph{margin-bottom:10pt}h1{display:block;font-size:17pt;letter-spacing:0}h2{font-size:13pt}h1,h2,h3,.pch{word-spacing:.08em}
+ .syn>:is(h2,h3),.ghd,.synb summary,.fold>summary{break-after:avoid}.synb summary{min-height:0;padding:4pt 0 2pt}.synb .body{padding:0 0 5pt;font-size:1em;line-height:1.45}.fold>summary{padding:4pt 0}.fold>.lzb{padding:0}.gpair{grid-template-columns:1fr 1fr;gap:4pt 14pt}
+ :host(.pnb) .page{display:none}:host(.pnb) #print{display:block}
+ #print h1{font-size:20pt;color:var(--rd)}#print>p{margin:3pt 0 0;color:var(--mute)}#print .pch{font-size:14pt;margin:16pt 0 0;break-after:avoid}#print h3{font-size:12pt;margin:0;break-after:avoid;color:var(--rd)}.pmeta{margin:1pt 0 6pt;color:var(--mute);font-size:9.5pt;break-after:avoid}
+ #print section{border-top:1.2pt solid var(--rd);padding-top:8pt;margin-top:12pt}#print .mine{background:var(--rdS);border:0;padding:5pt 9pt;margin:8pt 0}
+ h1,h2,h3,h4,caption,.c-h,.qmeta,.enonce,.part>p,.freqn{break-after:avoid}.polist{margin:6pt 0}.polist:has(.graph){display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}p,li,tr,figure,.reflex,.pnote,.mine,table:not(.ft,.traps){break-inside:avoid}.psol{border:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+ #pane :is(.btn,.ibtn,.join){display:none!important}.calw .dayp{margin-top:14pt}.pnote{break-before:avoid}.cal-g{padding-right:1.5pt}.cal-r button{background:none}.empty{justify-items:start;padding:4pt 0;text-align:left}.empty .e-ic{display:none}
+ .graph{max-width:260pt!important;padding:0;border:0;border-radius:0;background:none}.graph.gm{max-width:150pt!important}.gtree{max-width:330pt!important}.pnote{border:1px solid var(--ln2);border-radius:4pt;padding:6pt 8pt;min-height:52pt;margin-top:8pt}.pnote p{margin:3pt 0}
+ .enonce,.sol,.psol,.body,.tw,.part>p,.rs,.exp,.bx,.ot,math[display=block]{overflow:visible}
+}
